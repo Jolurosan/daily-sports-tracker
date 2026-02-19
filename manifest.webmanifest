@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "Daily Sports Tracker",
+  "short_name": "Sports Tracker",
+  "description": "Track your daily sports activities and points.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10131a",
+  "theme_color": "#10131a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/app-icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/app-icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
