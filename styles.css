@@ -92,6 +92,42 @@ h1 {
     height: 28px;
     border-radius: 7px;
   }
+
+  .container {
+    margin: 16px auto;
+    padding: 0 12px 18px;
+  }
+
+  .card {
+    padding: 12px;
+  }
+
+  #activity-form {
+    gap: 10px;
+  }
+
+  #activity-form input,
+  #activity-form select {
+    min-height: 40px;
+    font-size: 16px;
+  }
+
+  .new-sport-row {
+    grid-template-columns: 1fr;
+  }
+
+  .new-sport-row button {
+    width: 100%;
+  }
+
+  .date-picker-panel {
+    width: 100%;
+  }
+
+  #openDatePicker {
+    min-width: 44px;
+    padding-inline: 10px;
+  }
 }
 
 @media (min-width: 1024px) {

@@ -1,11 +1,11 @@
-const CACHE_NAME = 'daily-sports-tracker-v2';
+const CACHE_NAME = 'daily-sports-tracker-v3';
 const ASSETS = [
   '/',
   '/index.html',
   '/styles.css',
   '/app.js',
   '/manifest.webmanifest',
-  '/icons/app-icon.svg',
+  '/icons/icon.png',
 ];
 
 self.addEventListener('install', (event) => {
